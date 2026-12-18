@@ -1,0 +1,8 @@
+# Decision log — Architect owned
+Record timestamp, decision, alternatives, reason, downstream owners and evidence.
+
+Initial decisions:
+- Single checkout with non-overlapping file ownership and independent Codex sessions; human manages coordination.
+- Three actual Fetch.ai agents; two genuine third-party marketplace purchases; no additional sponsors unless needed.
+- Manual recruitment with a mobile-friendly interview; user-confirmed marketplace purchase unless official integration is verified.
+- No claim of actual sales or successful registration until verified.

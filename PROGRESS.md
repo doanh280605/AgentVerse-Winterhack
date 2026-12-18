@@ -1,8 +1,11 @@
-# Progress
-- [x] Project setup documents, specialist configurations and skills.
-- [ ] Provision local environment and keys.
-- [ ] Prove real ACP agent registration, search and chat.
-- [ ] Freeze agent schemas; build three agents and interview UI.
-- [ ] Publish agents and recruit consenting users.
-- [ ] Select a business from observed demand; buy two services.
-- [ ] Integrate, fulfill, test, record demo and submit.
+# Progress — Architect owned
+- [x] Repository setup, specialist configurations and skills.
+- [x] Team operating agreement, ownership, handoffs and knowledge base.
+- [ ] Validate local setup without exposing secrets.
+- [ ] Parallel API research and live ACP proof.
+- [ ] Publish READY typed contracts.
+- [ ] Parallel implementation.
+- [ ] Publish three agents, conduct interviews.
+- [ ] Select a business, acquire two services from different creators.
+- [ ] Integrate and deliver, independent QA.
+- [ ] Record demo and submit by 6 PM Pacific.

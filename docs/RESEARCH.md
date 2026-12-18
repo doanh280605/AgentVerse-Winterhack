@@ -1,0 +1,2 @@
+# Verified research — Scout owned
+Begin from official references in SETUP.md. For each finding record URL, SDK version, exact supported method/schema and verification evidence. Separate documentation claims from live smoke tests and unsupported assumptions. Prioritize ACP, Agentverse registration/discovery, ASI:One, and third-party integration. The organizer marketplace is not Agentverse search; no purchase API verified yet.
