@@ -1,5 +1,5 @@
 # AgentVerse Winterhack — Zero-person company
 
-An experimental autonomous company: Atlas interviews consenting hackathon participants and discovers capabilities; Sol chooses an evidence-backed business and proposes purchases; Luna orchestrates purchased services and reports actual results. Target the Fetch.ai Best Use and Most Popular Agent cash prizes. All three core agents must use uAgents, be published and discoverable; integrate two genuine purchases from two different participants. Credits are virtual; never misrepresent demo fixtures as real demand or transactions.
+Atlas discovers unmet demand from consenting builders; Sol chooses a business and proposes purchases; Luna composes purchased services and fulfills orders. Target Fetch.ai Best Use and Most Popular Agent. Integrate two genuine purchases from two different participants. Credits are virtual; never misrepresent fixtures as transactions.
 
-Start with `AGENTS.md`, `docs/SETUP.md`, `docs/PROJECT.md` and `.env.example`. Project-level Codex roles and skills live in `.codex/agents/` and `.agents/skills/`.
+Start with [setup](docs/SETUP.md), [project specification](docs/PROJECT.md), [interview protocol](docs/INTERVIEW.md), and AGENTS.md. This repository contains planning and agent configurations, not a running product yet.
