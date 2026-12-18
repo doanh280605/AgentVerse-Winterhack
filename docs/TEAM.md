@@ -11,6 +11,6 @@ Six independent Codex sessions in the same checkout, managed by Doanh. Use GPT-6
 | Canvas | frontend/ | Mobile-first interview and operator dashboard, fixtures only until contracts ready |
 | Sentinel | tests/ | Acceptance matrix and executable tests after interfaces ready |
 
-Only each owner can edit its own handoff. A handoff is a shared message, not an automatic notification. Manager prompts peers to read when urgent. Read updated relevant handoffs before dependencies. Each reports with STATUS, COMPLETED, FILES MODIFIED, TEST RESULTS, DEPENDENCIES, BLOCKERS, NEXT ACTION.
+Coordinate directly with peers when supported by your actual client and record consequential requests, decisions, and handoffs in the shared knowledge base. Each owner edits only its own handoff; recipient acknowledges in its own file. Architect records cross-team decisions and contract changes in canonical docs. If messaging is unavailable, use the files and manager notifications; no automatic delivery is assumed. Each agent reports STATUS, COMPLETED, FILES MODIFIED, TEST RESULTS, DEPENDENCIES, BLOCKERS, NEXT ACTION.
 
 Sequence: parallel discovery/prototypes -> Architect publishes READY contracts informed by verified feasibility -> parallel implementation -> integration -> independent QA -> manager submits. Reserve final 40 minutes for demo/submission. Do not sacrifice the required three published agents/two genuine purchases to polish the dashboard.
